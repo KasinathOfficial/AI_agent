@@ -1,0 +1,13 @@
+{
+  "name": "agent-lion-3d",
+  "version": "1.0.0",
+  "description": "A 3D talking Agent Lion website",
+  "main": "index.js",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000"
+  },
+  "keywords": ["3d", "lion", "agent", "three.js"],
+  "author": "",
+  "license": "MIT"
+}
