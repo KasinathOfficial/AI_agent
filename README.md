@@ -31,7 +31,7 @@ A web-based 3D interactive website featuring a talking lion character built with
 
 1. Clone the repository
 ```bash
-git clone <repository-url>
+git clone https://github.com/KasinathOfficial/AI_agent.git
 cd agent-lion-3d
 ```
 
